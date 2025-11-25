@@ -1,0 +1,19 @@
+{
+  "name": "servidor-biblioteca",
+  "version": "1.0.0",
+  "description": "API de biblioteca con Express y MongoDB",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "mongoose": "^7.6.1",
+    "morgan": "^1.10.0",
+    "uuid": "^9.0.1"
+  }
+}
