@@ -17,7 +17,7 @@ app.use(cors());
 app.use(express.json());
 app.use(morgan("dev"));
 
-app.use("/api/books", bookRoutes);
+app.use("/books", bookRoutes);
 
 app.use((req, res) => {
   res.status(404).json({ message: "Resource not found" });
