@@ -280,7 +280,7 @@ Las contribuciones son bienvenidas. Abrir un issue con la propuesta o enviar un 
 ---
 
 ## 📄 Licencia
-Por definir. Incluir `LICENSE` con el tipo elegido (por ejemplo, MIT).
+MIT.
 
 ---
 
